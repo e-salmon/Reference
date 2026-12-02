@@ -46,9 +46,9 @@
         "editorInlayHint.typeForeground": "#787878cc",
         "editorInlayHint.typeBackground": "#08000088",
         // Diff
-        "diffEditor.insertedTextBackground": "#00cc001c",    // previous
-        "diffEditor.removedTextBackground": "#cc000022",     // previous
-        "diffEditor.insertedLineBackground": "#2273381c",
+        "diffEditor.insertedTextBackground": "#00cc001c",
+        "diffEditor.removedTextBackground": "#cc000022",
+        "diffEditor.insertedLineBackground": "#2263381c",
         "diffEditor.removedLineBackground": "#72333333",
         // Coverage Gutters
         "diffEditorGutter.insertedLineBackground": "#22733866",
@@ -102,27 +102,35 @@
     "editor.semanticTokenColorCustomizations": {
         "[Jellybeans]": {
             "rules": {
-                "property": "#d6cebb",
-                "interface": "#73b663",
-                "namespace": "#d77F3c",
-                "extensionMethod": "#48a4ff",
-                "operator": "#4ac788",
-                "parameter": "#ffffff",
+                "comment": "#986363",
                 "enum": "#c24ba5",
                 "enumMember": "#d87daa",
+                "extensionMethod": "#48a4ff",
+                "interface": "#73b663",
+                "namespace": "#d77F3c",
+                "operator": "#4ac788",
+                "parameter": "#ffffff",
+                "property": "#d6cebb",
+                "struct": "#86c691",
                 "variable": "#a0a0a0",
-                "comment": "#986363",
                 "xmlDocCommentDelimiter": "#6c3e3e",
                 "xmlDocCommentName": "#6c3e3e",
                 "xmlDocCommentText": "#a46060",
                 "xmlDocCommentAttributeName": "#c8c8c8",
-                "struct": "#86c691",
             }
         }
     },
     "editor.tokenColorCustomizations": {
         "[Jellybeans]": {
             "textMateRules": [
+                {
+                    "scope": [
+                        "variable.other.readwrite.powershell"
+                    ],
+                    "settings": {
+                        "foreground": "#d75670"
+                    }
+                },
                 {
                     "scope": [
                         "support.type.property-name",
@@ -175,22 +183,16 @@
     "csharp.inlayHints.enableInlayHintsForImplicitVariableTypes": true,
     "dotnet.inlayHints.enableInlayHintsForObjectCreationParameters": true,
     "cSpell.ignoreWords": [
-        "Newtonsoft",
-        "SAPCONCUR"
+        "Newtonsoft"
     ],
     "cSpell.userWords": [
         "baseuri",
         "Behavior",
         "Contrib",
         "Deserialised",
-        "Everbridge",
-        "Iata",
         "Memberwise",
-        "Pnrs",
         "Replacer",
-        "Timezone",
-        "Traveler",
-        "Traxo"
+        "Timezone"
     ],
     "workbench.startupEditor": "none",
     "github.copilot.advanced": {},
